@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/kebijakan-privasi/layout,_N_T_/kebijakan-privasi/page,_N_T_/kebijakan-privasi"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3b415ad5ba36f38f9d90baa8b67c70c48561dc74774352c48a51bbb672e435fa/$/kebijakan-privasi",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/kebijakan-privasi/page"
+    },
+    "isFallback": false
+  }
+}

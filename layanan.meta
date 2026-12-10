@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/layanan/layout,_N_T_/layanan/page,_N_T_/layanan"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/50d857b037b0988a19e64fcc31fe2966a16b203b460bbd357c03c03244c10adb/$/layanan",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/layanan/page"
+    },
+    "isFallback": false
+  }
+}

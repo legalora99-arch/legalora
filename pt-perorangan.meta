@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/artikel/layout,_N_T_/artikel/[slug]/layout,_N_T_/artikel/[slug]/page,_N_T_/artikel/pt-perorangan"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3738ffe33ca7c95dce3aef34c1e03366274b1226d974c850aa0c680bba2dbd3d/$/artikel/pt-perorangan",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/artikel/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

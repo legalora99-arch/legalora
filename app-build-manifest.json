@@ -1,0 +1,116 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/app/_not-found/page-c717db2e004c99cd.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/css/cb015341d1320b82.css",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/layout-c319706ed6da86b1.js"
+    ],
+    "/robots.txt/route": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/app/robots.txt/route-a91937aa26315a84.js"
+    ],
+    "/sitemap.xml/route": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/app/sitemap.xml/route-a91937aa26315a84.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/700-3846e07dd6bb1fbc.js",
+      "static/chunks/341-21283f186fb4bd97.js",
+      "static/chunks/app/page-0a338d3baf4b5a54.js"
+    ],
+    "/artikel/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/artikel/page-906778e80fcabcfb.js"
+    ],
+    "/kebijakan-privasi/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/app/kebijakan-privasi/page-a91937aa26315a84.js"
+    ],
+    "/faq/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/faq/page-d9768e5873a06d67.js"
+    ],
+    "/layanan/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/layanan/page-a298a2b58c98c499.js"
+    ],
+    "/syarat-ketentuan/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/app/syarat-ketentuan/page-a91937aa26315a84.js"
+    ],
+    "/harga/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/harga/page-f0696e0be5f03dda.js"
+    ],
+    "/kontak/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/341-21283f186fb4bd97.js",
+      "static/chunks/app/kontak/page-9f53c30f869c3e84.js"
+    ],
+    "/artikel/[slug]/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/app/artikel/[slug]/page-0f6b71fa8bb9abdf.js"
+    ],
+    "/tentang/page": [
+      "static/chunks/webpack-12410936ddd98162.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-47e3db48f619c8ed.js",
+      "static/chunks/297-4efb25cc8fa748de.js",
+      "static/chunks/700-3846e07dd6bb1fbc.js",
+      "static/chunks/app/tentang/page-85107aa78ac99136.js"
+    ]
+  }
+}

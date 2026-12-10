@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/harga/layout,_N_T_/harga/page,_N_T_/harga"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/8e466d11945008b8d269897c42410cf42d0d5f0ddd9e31baffea7e5c92a49101/$/harga",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/harga/page"
+    },
+    "isFallback": false
+  }
+}

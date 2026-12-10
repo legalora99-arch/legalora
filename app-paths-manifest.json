@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/icon.svg/route": "app/icon.svg/route.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/page": "app/page.js",
+  "/artikel/page": "app/artikel/page.js",
+  "/kebijakan-privasi/page": "app/kebijakan-privasi/page.js",
+  "/faq/page": "app/faq/page.js",
+  "/layanan/page": "app/layanan/page.js",
+  "/syarat-ketentuan/page": "app/syarat-ketentuan/page.js",
+  "/harga/page": "app/harga/page.js",
+  "/kontak/page": "app/kontak/page.js",
+  "/artikel/[slug]/page": "app/artikel/[slug]/page.js",
+  "/tentang/page": "app/tentang/page.js"
+}
